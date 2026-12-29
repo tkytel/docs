@@ -70,4 +70,64 @@ TKYTEL COMMENT XX
   下させることにより到達距離を大きくできるのかについて検証することが求
   められた。
 
-2. 当日の動き
+2. 当日の動き・考察
+
+    当日の動き及び考察については、[SLIDE, NOTE, VRCENG, VRCCSG] に充分
+  述べられているため、詳細を省略する。
+
+3. 実装
+
+    実装は [KusaReMKN/ShinJiCOM] に公開されている。
+
+4. 費用
+
+    本実験に係る費用は、下表の通りである。
+
+    物品購入費     45,007
+    旅費          110,030
+    輸送費            N/A
+    貸借料         21,626
+    宿泊費         12,200
+  -------------------------
+        計        188,863
+
+5. おわりに
+
+    たのしかった。またやりたい。
+
+    それはそれとして、ことが終わってからの反省をさっさと済ましてしまう
+  べきである。
+
+6. 参照
+
+  [TC37]:   KusaReMKN.
+            IP over Private LoRa に関する予備実験の報告.
+            TKYTEL COMMENT 37.  2026-04-27.
+            <https://tkytel.github.io/docs/37.txt>
+
+  [TC32]:   KusaReMKN.
+            宍道湖の周回に要する時間及び東西間における見通しについて.
+            TKYTEL COMMENT 32.  2026-03-01.
+            <https://tkytel.github.io/docs/32.txt>
+
+  [TC36]:   KusaReMKN.
+            IP over Private LoRa に関する検討以前.
+            TKYTEL COMMENT 36.  2026-04-02.
+            <https://tkytel.github.io/docs/36.txt>.
+
+  [SLIDE]:  上羽 未栞, 一式 すみれ, ささくらり, そら, 佐伯 真紘.
+  [NOTE]:   宍道湖の両岸でしりとりしてみた.
+            <https://kusaremkn.com/slides/2026-05-22-slide.pdf>
+            <https://kusaremkn.com/slides/2026-05-22-note.pdf>
+  [VRCENG]: エンジニア作業飲み集会 #176.  2026-05-22.
+            <https://www.youtube.com/watch?v=sLu6kjdtJAA>
+  [VRCCSG]: CS集会 #79.  2026-06-02.
+            <https://www.youtube.com/watch?v=TBxxnLky9nQ>
+
+  [KusaReMKN/ShinJiCOM]:
+            KusaReMKN.
+            ShinJiCOM: IP over Private LoRa.
+            GitHub.
+            <https://github.com/KusaReMKN/shinjicom>
+
+                                                                    以上
