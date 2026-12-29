@@ -3,7 +3,7 @@ TKYTEL COMMENT XX
                                                  一式 すみれ <i@yude.jp>
                                             ささくらり <m@sasakulab.com>
                                               そら <sola@hk-shuttle.net>
-                                            佐伯 真紘 <me@scrwnl.eu.org>
+                                            佐伯 真紘 <mahiro@scrwnl.eu.org>
                                                               2026-07-XX
 
                     ShinJiCOM: IP over Private LoRa
